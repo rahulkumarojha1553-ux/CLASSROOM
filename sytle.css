@@ -1,0 +1,22 @@
+h1 {
+    color: brown;
+}
+p{
+    color: aliceblue;
+    background-color: black;
+}
+batton{
+    color: blueviolet;
+    background-color: chartreuse;
+}
+body{
+    background-color: beige;
+}
+p{
+    text-align:center ;
+
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+}

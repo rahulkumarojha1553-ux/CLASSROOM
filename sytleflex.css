@@ -1,0 +1,29 @@
+body{
+    text-align: center;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container {
+    width: 800px;
+    height: 200px;
+}
+#box1 { 
+    background-color: aqua;
+}
+#box2{
+    background-color: aquamarine;
+}
+#box3{
+    background-color: rgb(212, 28, 28);
+}
+#box4{
+    background-color: rgb(108, 16, 189);
+}
+#box5{
+    background-color: rgb(227, 179, 37);
+}

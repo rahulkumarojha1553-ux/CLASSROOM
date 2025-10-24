@@ -1,0 +1,23 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid red;
+    display: inline-block;
+}
+
+#box1 {
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+#box2 {
+    position: static;
+}
+#box3{
+    position: fixed;
+}
+box1 {
+    background-image: url("lion_photo.jpg");
+    background-size: cover;
+}
