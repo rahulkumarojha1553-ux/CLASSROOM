@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+        div {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        form div {
+            margin-bottom: 20px;
+        }
+        form div input[type="checkbox"],
+        form div input[type="radio"] {
+            width: auto;
+            margin-right: 10px;
+        }
+        form div label {
+            display: inline;
+        }
+        form div select {
+            width: auto;
+        }
+        form div textarea {
+            width: 100%;
+            height: 100px;
+        }
+        form div input[type="file"] {
+            padding: 5px;
+        }
+        form div button {
+            width: 48%;
+            margin-right: 4%;
+        }
+        form div button[type="reset"] {
+            width: 48%;
+            margin-right: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Forms in HTML </h1>
+    <form action="/submit.php">
+        <div>X
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        </div>
+        <div>
+        <label for="ph">Phone</label>
+        <input type="tel" id="ph" name="ph" required>
+        </div>
+        <div>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+        </div>
+        <div>
+        <label for="gender">Gender</label>
+        <select id="gender"required>    
+            <option value="male">male</option>
+            <option value="female">female</option> 
+            <option value="other">other</option>
+        </select>  
+        </div>
+        <!-- checkbox   -->
+        <div>
+            <label>Hobbies:</label>
+            <input type="checkbox" id="hobby1" name="hobby1" value="reading">
+            <label for="hobby1">Reading</label>
+            <input type="checkbox" id="hobby2" name="hobby2" value="traveling">
+            <label for="hobby2">Traveling</label>
+            <input type="checkbox" id="hobby3" name="hobby3" value="gaming">
+            <label for="hobby3">Gaming</label>
+        <div>
+            <div>
+                 <!-- radio buttons  -->
+                <p>Subscription Plan</p>
+                <input type="radio" id="plan1" name="plan" value="basic" checked>
+                <label for="plan1">Basic</label>
+                <input type="radio" id="plan2" name="plan" value="premium">
+                <label for="plan2">Premium</label>
+                <input type="radio" id="plan3" name="plan" value="pro">
+                <label for="plan3">Pro</label>
+            </div>
+        </div>
+        <div>
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+        </div>
+        <div>
+            <label for="file">Upload File</label>
+            <input type="file" id="file" name="file">
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,38 @@
+.container {
+    color: aqua;
+    padding: 0;
+    margin: 0;
+}
+
+div {
+    background-color: black;
+    padding: 0;margin: 0;
+   
+    
+    
+}
+ul{
+     text-align: right;
+     margin: 23px;
+     color: aquamarine;
+
+     
+}
+.bg{
+    height: 55vh;
+}
+.flex-all-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+footer{
+    height: 12vh;
+    background-color: black;
+    color: azure;
+}
+/* ol {
+    float: ;
+} */
